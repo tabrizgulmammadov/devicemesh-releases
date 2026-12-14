@@ -23,7 +23,7 @@ The source code is in a separate repository. This one holds only release files, 
 - Do not trust this page or GitHub alone. Trust a file only if its minisign signature verifies with the DeviceMesh release key.
 - The agent checks the same signature before it installs an update. It accepts only a newer version than its own.
 - The trusted comment of each signature names the file, the version and the target. A file cannot be passed off as another file.
-- Releases are immutable: after publication, the files and the tag cannot change.
+- GitHub immutable releases are not turned on yet. The signature check is what protects you: a changed file does not verify.
 
 ## Release key
 
@@ -73,7 +73,7 @@ See the install guide of the DeviceMesh source repository for each OS. The packa
 ## Report a problem
 
 - A download or install problem: open an issue here.
-- A security problem, such as a file that does not verify: use **Security, Report a vulnerability** in this repository. Do not open a public issue.
+- A security problem, such as a file that does not verify: private vulnerability reporting is not turned on yet. Open an issue that says only that you have a security report, with no details. The owner then contacts you privately.
 
 ## License
 

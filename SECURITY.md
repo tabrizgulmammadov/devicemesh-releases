@@ -2,7 +2,7 @@
 
 ## Report a problem
 
-Use **Security, Report a vulnerability** in this repository. It opens a private report that only the owner can read. Do not open a public issue for a security problem.
+Private vulnerability reporting is not turned on yet. Open an issue that says only that you have a security report, with no details. The owner then contacts you privately. Do not put the details in a public issue.
 
 Report, for example:
 
