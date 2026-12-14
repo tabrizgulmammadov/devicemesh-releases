@@ -28,10 +28,11 @@ The source code is in a separate repository. This one holds only release files, 
 ## Release key
 
 ```text
-Not published yet.
+untrusted comment: minisign2 public key 2F194E7F5579B1F0
+U0zwsXlVf04ZLwLuStUF+20IeVy61Hd588AijMAFxWjGCkiL248EcCTW
 ```
 
-The key will also be in the source repository as `docs/minisign.pub`. Both copies must be the same.
+A minisign 2 key (SLH-DSA), key ID `2F194E7F5579B1F0`, made on 2026-12-14. The same key is in the source repository as `docs/minisign.pub`, and every agent build carries it. Minisign 0.12 and earlier cannot verify its signatures.
 
 ## What a release holds
 
@@ -42,13 +43,13 @@ The key will also be in the source repository as `docs/minisign.pub`. Both copie
 | Linux x86_64 and aarch64 (Fedora, RHEL) | `.rpm` |
 | macOS Apple silicon and Intel | `.pkg`, one per CPU |
 
-Each file has a `<file>.minisig` signature next to it. `SHA256SUMS` lists the SHA-256 of every file and has its own `SHA256SUMS.minisig`.
+Each file has a `<file>.minisig2` signature next to it. `SHA256SUMS` lists the SHA-256 of every file and has its own `SHA256SUMS.minisig2`.
 
 ## Verify a file
 
-1. Install minisign: `winget install jedisct1.minisign`, `brew install minisign` or `apt install minisign`.
+1. Install minisign 2: `winget install jedisct1.minisign` or `brew install minisign`. Distribution packages are often 0.x, which cannot verify this key; on Linux use the official build from the minisign releases on GitHub. Check with `minisign -v`.
 2. Save the release key above as `minisign.pub`.
-3. Download the file and its `.minisig` from the same release.
+3. Download the file and its `.minisig2` from the same release, into one folder.
 4. Run:
 
    ```sh
