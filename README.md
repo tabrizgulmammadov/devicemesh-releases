@@ -16,7 +16,7 @@ This repository holds the signed release files of DeviceMesh. DeviceMesh lets on
 
 The source code is in a separate repository. This one holds only release files, one GitHub release per version, so older versions stay available.
 
-> Status: no release yet. The release key is not published yet, so there is nothing to verify. Do not install a file from here until this page shows the public key.
+> Status: the latest release is [v0.1.0](https://github.com/tabrizgulmammadov/devicemesh-releases/releases/latest), published on 2026-12-14. Verify each file with the release key below before you install it.
 
 ## Trust model
 
