@@ -28,11 +28,11 @@ The source code is in a separate repository. This one holds only release files, 
 ## Release key
 
 ```text
-untrusted comment: minisign2 public key 2F194E7F5579B1F0
-U0zwsXlVf04ZLwLuStUF+20IeVy61Hd588AijMAFxWjGCkiL248EcCTW
+untrusted comment: minisign2 public key CBA80A1DE11D3C70
+U0xwPB3hHQqoy8GMmE4JrJhIk948wkXBk7a6Gr1Och3KtvD+xI9Sd4oX
 ```
 
-A minisign 2 key (SLH-DSA), key ID `2F194E7F5579B1F0`, made on 2026-12-14. The same key is in the source repository as `docs/minisign.pub`, and every agent build carries it. Minisign 0.12 and earlier cannot verify its signatures.
+A minisign 2 key (SLH-DSA), key ID `CBA80A1DE11D3C70`, made on 2026-12-14. The same key is in the source repository as `docs/minisign.pub`, and every agent build carries it. Minisign 0.12 and earlier cannot verify its signatures.
 
 ## What a release holds
 
