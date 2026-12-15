@@ -16,7 +16,7 @@ This repository holds the signed release files of DeviceMesh. DeviceMesh lets on
 
 The source code is in a separate repository. This one holds only release files, one GitHub release per version, so older versions stay available.
 
-> Status: the latest release is [v0.1.0](https://github.com/tabrizgulmammadov/devicemesh-releases/releases/latest), published on 2026-12-14. Verify each file with the release key below before you install it.
+> Status: every change on `main` of the source repository that raises the version is released here by its release workflow, signed with the key below. The newest one is [latest](https://github.com/tabrizgulmammadov/devicemesh-releases/releases/latest). Verify each file with the release key below before you install it.
 
 ## Trust model
 
@@ -42,6 +42,9 @@ A minisign 2 key (SLH-DSA), key ID `CBA80A1DE11D3C70`, made on 2026-12-14. The s
 | Linux x86_64 and aarch64 (Debian, Ubuntu) | `.deb` |
 | Linux x86_64 and aarch64 (Fedora, RHEL) | `.rpm` |
 | macOS Apple silicon and Intel | `.pkg`, one per CPU |
+| Telegram bot, Linux x86_64 and arm64 | `devicemesh-bot-<version>-linux-x86_64`, `-linux-arm64` |
+| Telegram bot, macOS Apple silicon and Intel | `devicemesh-bot-<version>-macos-arm64`, `-macos-x86_64` |
+| Telegram bot, Windows x86_64 | `devicemesh-bot-<version>-windows-x86_64.exe` |
 
 Each file has a `<file>.minisig2` signature next to it. `SHA256SUMS` lists the SHA-256 of every file and has its own `SHA256SUMS.minisig2`.
 
