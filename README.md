@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/devicemesh-128.png" width="96" height="96" alt="DeviceMesh logo">
+  <img src="assets/bot-avatar.jpg" width="112" height="112" alt="DeviceMesh bot profile picture">
 </p>
 
 <h1 align="center">DeviceMesh Releases</h1>
@@ -72,12 +72,14 @@ On Windows, compare the output of `Get-FileHash FILE -Algorithm SHA256` with the
 
 ## Install
 
-See the install guide of the DeviceMesh source repository for each OS. The packages are not signed by Apple or Microsoft. Windows SmartScreen and macOS Gatekeeper can show a warning. The minisign check above is what proves the file.
+See the README of the DeviceMesh source repository for each OS. The packages are not signed by Apple or Microsoft. Windows SmartScreen and macOS Gatekeeper can show a warning. The minisign check above is what proves the file.
 
 ## Report a problem
 
 - A download or install problem: open an issue here.
-- A security problem, such as a file that does not verify: use **Security, Report a vulnerability** in this repository. Do not open a public issue.
+- A security problem, such as a file that does not verify, a release key here that differs from `docs/minisign.pub` in the source repository, or a file that changed after publication: use **Security, Report a vulnerability** in this repository. It opens a private report that only the owner can read. Do not open a public issue.
+
+This repository holds no code and no secrets. A device accepts a file only if its signature verifies with the release key built into the agent, so a changed file is rejected even if someone changes this repository.
 
 ## License
 
